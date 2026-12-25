@@ -22,7 +22,7 @@
     "cz-git": "1.14.1",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "wrangler": "4.176.1"
+    "wrangler": "4.177.0"
   },
   "overrides": {},
   "config": {
